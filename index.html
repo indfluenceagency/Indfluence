@@ -55,9 +55,11 @@ footer{background:var(--deep);color:#d9c6a6;padding:3.5rem 1.2rem calc(2rem + en
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 .tag{font:italic 500 1.4rem "Cormorant Garamond",serif;color:var(--gold);margin:1.6rem 0 3rem}.tag i{font-style:normal;margin:0 .7rem;font-size:.9rem;opacity:.8}.hero{border-bottom:1px solid var(--line);padding-bottom:0}.cta2{display:flex;flex-wrap:wrap;gap:.8rem;margin:.6rem 0 .2rem}.cta2 .btn{margin:0}.cap{font-size:.82rem;opacity:.75;margin:.4rem 0 0}.num{margin-bottom:.9rem}.card h3{margin-top:.1rem}#pl .card{display:flex;flex-direction:column}#pl .card ul{margin-bottom:1.5rem}#pl .card .btn{margin-top:auto;align-self:flex-start}
 .slots{align-items:center;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.cc{text-align:center;padding:1.6rem 1rem;border:1px solid var(--line);background:rgba(255,253,248,.8);transition:transform .4s}.cc:hover{transform:translateY(-4px)}.cc img{width:130px;height:130px;border-radius:50%;object-fit:cover;border:1px solid var(--gold);padding:5px;margin-bottom:.8rem}.cc h3{font-size:1.5rem}.hd{font-size:.8rem;letter-spacing:.14em;color:var(--gold);margin:.2rem 0 .7rem}.ni{display:inline-block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--pu);border-bottom:1px solid var(--line);padding-bottom:.2rem;margin-bottom:1rem}.st{display:flex;justify-content:center;gap:1.6rem}.st b{display:block;font:500 1.9rem "Cormorant Garamond",serif;color:var(--pu);line-height:1}.st small{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;opacity:.7}.slots .slot{max-width:200px;justify-self:center;width:100%}.fn{font-size:.78rem;opacity:.7;margin-top:.6rem}
+.cform{max-width:640px;margin:2rem auto 0;text-align:left;display:grid;gap:1.1rem}.cform label{display:block;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ap)}.cf2{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}@media(max-width:600px){.cf2{grid-template-columns:1fr}}.cform input,.cform select,.cform textarea{display:block;width:100%;margin-top:.45rem;padding:.85rem 1rem;font:400 1rem "DM Sans",sans-serif;letter-spacing:normal;text-transform:none;color:var(--ap);background:rgba(245,215,175,.06);border:1px solid var(--line);border-radius:0}.cform select option{color:#2e0c1e}.cform input:focus,.cform select:focus,.cform textarea:focus{outline:2px solid var(--gold);outline-offset:1px}.cform .btn{justify-self:start;cursor:pointer;margin:0}.cform .btn:disabled{opacity:.6;cursor:wait}#cm{margin:0;min-height:1.4em;font-size:.95rem}#cm.ok{color:var(--gold)}#cm.err{color:#ffb4a8}
+header .btn.alt{background:transparent;color:var(--gold)}header .btn.alt:hover{background:var(--gold);color:var(--deep)}
 </style></head><body>
 <header><div class="bar"><a href="#top"><img id="lg" alt="Indfluence"></a><button id="mb" aria-expanded="false">Menu</button>
-<nav id="nav"><a href="#story">Story</a><a href="#help">Creators</a><a href="#brands">Brands</a><a href="#plans">Plans</a><a href="#founders">Founders</a><a href="#faq">FAQ</a><a class="btn" href="#contact">Contact</a></nav></div></header>
+<nav id="nav"><a href="#story">Story</a><a href="#help">Creators</a><a href="#brands">Brands</a><a href="#plans">Plans</a><a href="#founders">Founders</a><a href="#faq">FAQ</a><a class="btn alt" href="https://calendar.app.google/DRQc6Jd7WQbBuYYz9" target="_blank" rel="noopener">Book a call</a><a class="btn" href="#contact">Contact Us</a></nav></div></header>
 <main id="top">
 <section class="hero"><div class="in split"><div class="rv"><div class="lab">Bienvenue · Paris × India</div>
 <h1>Connecting <span class="rot" aria-live="polite"><span id="rw">Creators</span></span></h1>
@@ -102,8 +104,16 @@ END PLAYGROUND -->
 <details><summary>Do you only work with Indian brands?</summary><p>No. We start with Indian-origin and multicultural creators in France, but we welcome brands of every kind.</p></details>
 <details><summary>Do creators pay anything upfront?</summary><p>No. There are no upfront fees, and we never promise deals or income we can’t keep.</p></details>
 <details><summary>How does a collaboration start?</summary><p>Creators apply with a short form, then have a 20-minute intro call. Brands share a brief, and we propose the right creators.</p></details></div></section>
-<section class="dark" id="contact"><div class="in" style="text-align:center"><div class="lab">À bientôt</div><h2>On s’appelle ?</h2><p>Book a 20-minute call, send an email, or follow our WhatsApp channel.</p>
-<a class="btn" href="https://calendar.app.google/DRQc6Jd7WQbBuYYz9" target="_blank" rel="noopener">Book a call</a><a class="btn" href="mailto:hello@indfluence.agency">Email us</a><a class="btn" href="https://whatsapp.com/channel/0029VbEBoBFId7nIhm5TOa0a" target="_blank" rel="noopener">WhatsApp channel</a></div></section>
+<section class="dark" id="contact"><div class="in" style="text-align:center"><div class="lab">À bientôt</div><h2>On s’appelle ?</h2><p>Send us a message, book a 20-minute call, or follow our WhatsApp channel.</p>
+<form id="cf" class="cform" novalidate>
+<div class="cf2"><label>Name<input name="name" type="text" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label></div>
+<label>I’m a<select name="role"><option>Creator</option><option>Brand</option><option>Something else</option></select></label>
+<label>Message<textarea name="message" rows="5" required></textarea></label>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+<button class="btn" type="submit" id="cs">Send message</button>
+<p id="cm" role="status" aria-live="polite"></p>
+</form>
+<div class="cta2" style="justify-content:center;margin-top:2.4rem"><a class="btn" href="https://calendar.app.google/DRQc6Jd7WQbBuYYz9" target="_blank" rel="noopener">Book a call</a><a class="btn" href="https://whatsapp.com/channel/0029VbEBoBFId7nIhm5TOa0a" target="_blank" rel="noopener">WhatsApp channel</a></div></div></section>
 </main>
 <div class="mq" aria-hidden="true"><div id="mq"></div></div>
 <footer><img id="fl" alt="Indfluence"><p class="serif" style="font-style:italic;font-size:1.4rem;color:var(--ap)">Connecting Brands, Creators &amp; Cultures.</p><div class="soc" id="soc"></div><p style="font-size:.85rem">hello@indfluence.agency · Paris, France</p><p style="font-size:.78rem;opacity:.7">© 2026 Indfluence</p></footer>
@@ -124,4 +134,15 @@ document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{document.que
 document.getElementById("mb").onclick=e=>{const o=nav.classList.toggle("open");e.target.setAttribute("aria-expanded",o)};nav.onclick=e=>{if(e.target.tagName=="A")nav.classList.remove("open")};
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("vis");io.unobserve(e.target);const n=e.target.querySelector("[data-n]");if(n){const t=+n.dataset.n;let c=0;const id=setInterval(()=>{c=Math.min(t,c+Math.max(1,t/30|0));n.textContent=c;if(c>=t)clearInterval(id)},40)}}),{threshold:.15});
 document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+
+(function(){var f=document.getElementById("cf"),m=document.getElementById("cm"),b=document.getElementById("cs");if(!f)return;
+f.addEventListener("submit",function(e){e.preventDefault();m.className="";
+var d=new FormData(f);if(d.get("_honey"))return;
+if(!d.get("name").trim()||!/^\S+@\S+\.\S+$/.test(d.get("email"))||!d.get("message").trim()){m.className="err";m.textContent="Please add your name, a valid email and a message.";return}
+b.disabled=true;m.textContent="Sending…";
+var o={name:d.get("name"),email:d.get("email"),role:d.get("role"),message:d.get("message"),_subject:"New message from the Indfluence website",_template:"table",_captcha:"false"};
+fetch("https://formsubmit.co/ajax/hello@indfluence.agency",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(o)})
+.then(function(r){return r.json()}).then(function(j){if(j.success==="true"||j.success===true){f.reset();m.className="ok";m.textContent="Thank you! Your message is on its way, and we’ll reply soon."}else throw 0})
+.catch(function(){m.className="err";m.textContent="Sorry, something went wrong. Please try again in a moment, or write to hello@indfluence.agency."})
+.finally(function(){b.disabled=false})})})();
 </script></body></html>
