@@ -141,7 +141,7 @@ var d=new FormData(f);if(d.get("_honey"))return;
 if(!d.get("name").trim()||!/^\S+@\S+\.\S+$/.test(d.get("email"))||!d.get("message").trim()){m.className="err";m.textContent="Please add your name, a valid email and a message.";return}
 b.disabled=true;m.textContent="Sending…";
 var o={name:d.get("name"),email:d.get("email"),role:d.get("role"),message:d.get("message"),_subject:"New message from the Indfluence website",_template:"table",_captcha:"false"};
-fetch("https://formsubmit.co/ajax/hello@indfluence.agency",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(o)})
+fetch("https://formsubmit.co/ajax/c8efed6a14dd6b30b7d547c0ca10ea6d",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(o)})
 .then(function(r){return r.json()}).then(function(j){if(j.success==="true"||j.success===true){f.reset();m.className="ok";m.textContent="Thank you! Your message is on its way, and we’ll reply soon."}else throw 0})
 .catch(function(){m.className="err";m.textContent="Sorry, something went wrong. Please try again in a moment, or write to hello@indfluence.agency."})
 .finally(function(){b.disabled=false})})})();
